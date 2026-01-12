@@ -1,4 +1,4 @@
-# 📚 Book Management System API
+# 📚 Bookify
 
 ## 📖 Description
 
